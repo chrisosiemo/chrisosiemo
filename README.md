@@ -37,7 +37,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 - <h2>Data science and Data analytics Projects </h2>
 - [Datascience  ](https://github.com/chrisosiemo/machine-learning)
 - Machine learning
-- [Data analytics]
+- [Data engineer](https://github.com/chrisosiemo/Ingest-Data-with-Dataflows-Gen2-in-Microsoft-Fabric)
 - <h2>programming projects</h2>
   
   
