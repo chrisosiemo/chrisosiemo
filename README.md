@@ -62,7 +62,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
  
 <h2>Certifications</h2>
 -Aws solution architect,
--alx Cybersecurity,
+-alx Cybersecurity,Fabric Data Engineer,
 
 <h2>Youtube</h2>
 - [How to get into Cybersecurity Starting From Zero]()
