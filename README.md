@@ -35,10 +35,11 @@ My journey in computer science has led me to develop a passion for cybersecurity
   - Detection Lab
   - SOC Automation Project
 - <h2>Data science and Data analytics Projects </h2>
-- [Datascience  ](https://github.com/chrisosiemo/machine-learning)
-- Machine learning
+  Datascience
+- [ Machine learning](https://github.com/chrisosiemo/machine-learning) 
 - [Data engineer](https://github.com/chrisosiemo/Ingest-Data-with-Dataflows-Gen2-in-Microsoft-Fabric)
 - [machine learning finance](https://github.com/chrisosiemo/machine-learning-finance-projects/tree/main/machine%20learning%20finance%20projects)
+- 
 - <h2>programming projects</h2>
   
   
