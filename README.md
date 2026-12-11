@@ -61,7 +61,8 @@ My journey in computer science has led me to develop a passion for cybersecurity
   -
  
 <h2>Certifications</h2>
-Credly: https://www.credly.com/users/christopher-osiemo 
+ Credly: https://www.credly.com/users/christopher-osiemo 
+
 -Comptia csya+,
 -Aws solution architect,
 -alx Cybersecurity,
