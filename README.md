@@ -61,6 +61,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
   -
  
 <h2>Certifications</h2>
+ [Credly]: https://www.credly.com/users/christopher-osiemo
 -Aws solution architect,
 -alx Cybersecurity,Fabric Data Engineer,
 
